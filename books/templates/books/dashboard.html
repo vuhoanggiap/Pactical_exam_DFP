@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+</head>
+<body>
+    <p>Welcome, {{ user.username }}!</p>
+    <a href="{% url 'logout' %}">Logout</a>
+    <br><br>
+    <a href="{% url 'book_list' %}" style="font-weight: bold;">👉 Go to Book Management</a>
+</body>
+</html>
